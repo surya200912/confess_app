@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Love Confession 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="splash">
+    <h1>💘 Created by Rizz Coder Surya 😎 💘</h1>
+    <p>Confess your love in the cutest way possible!</p>
+    <button onclick="showSetup()">Start</button>
+  </div>
+
+  <div class="setup hidden">
+    <h2>Generate Your Confession Link 💌</h2>
+    <input type="text" id="sender" placeholder="Your Name">
+    <input type="text" id="crush" placeholder="Crush's Name">
+    <textarea id="message" placeholder="Write a sweet message"></textarea>
+    <select id="bgm">
+      <option value="shapeofyou.mp3">Shape of You 🎶</option>
+      <option value="sairat.mp3">Sairat 🎶</option>
+      <option value="tamil.mp3">Tamil Song 🎶</option>
+      <option value="mallu.mp3">Mallu Song 🎶</option>
+    </select>
+    <button onclick="generateLink()">Generate Link</button>
+    <p id="linkResult"></p>
+  </div>
+
+  <div class="confession hidden" id="confession">
+    <h2 id="confessText"></h2>
+    <p id="confessMsg"></p>
+    <p>Do you like me?</p>
+    <button onclick="yesClicked()">Yes 💖</button>
+    <button id="noBtn" onmouseover="moveNo()">No 😢</button>
+  </div>
+
+  <div class="celebration hidden" id="celebration">
+    <h2>Yay! 💕</h2>
+    <p id="finalMsg"></p>
+    <canvas id="heartsCanvas"></canvas>
+    <button onclick="showGames()">Check our Bond 🔮</button>
+  </div>
+
+  <div class="games hidden" id="games">
+    <h2>💖 Love Games 💖</h2>
+    <p>Love Calculator 🔢</p>
+    <input type="text" id="name1" placeholder="Your Name">
+    <input type="text" id="name2" placeholder="Crush's Name">
+    <button onclick="loveCalc()">Calculate</button>
+    <p id="loveResult"></p>
+
+    <p>FLAMES 🔥</p>
+    <button onclick="flames()">Play FLAMES</button>
+    <p id="flamesResult"></p>
+  </div>
+
+  <div class="about hidden">
+    <h3>About This App</h3>
+    <p>This fun app was created by <b>Rizz Coder Surya 😎</b> so anyone can confess to their crush in style. Generate a link, share it, and see the magic happen!</p>
+  </div>
+
+  <audio id="bgmPlayer" autoplay loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
